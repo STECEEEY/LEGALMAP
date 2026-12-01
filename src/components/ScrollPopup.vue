@@ -48,7 +48,7 @@
                   rel="noopener noreferrer"
                   style="color: #8a7a5a; text-decoration: underline;"
                 >
-                  中国人大网 www.npc.gov.cn
+                  国家法律法规数据库：https://flk.npc.gov.cn
                 </a>
                 <span style="margin: 0 6px;">｜</span>
                 <span style="font-size: 0.85em; opacity: 0.7;">
