@@ -1274,7 +1274,7 @@ onBeforeUnmount(() => {
    ============================================================ */
 .status-bar {
   position: fixed;
-  bottom: 40px;
+  bottom: 10px;
   left: 50%;
   transform: translateX(-50%);
   display: flex;
