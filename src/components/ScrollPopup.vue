@@ -48,7 +48,7 @@
                   rel="noopener noreferrer"
                   style="color: #8a7a5a; text-decoration: underline;"
                 >
-                  国家法律法规数据库：https://flk.npc.gov.cn
+                  国家法律法规数据库：https://flk.npc.gov.cn/index
                 </a>
                 <span style="margin: 0 6px;">｜</span>
                 <span style="font-size: 0.85em; opacity: 0.7;">
