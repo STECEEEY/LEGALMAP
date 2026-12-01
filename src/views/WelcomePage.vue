@@ -30,7 +30,7 @@
         autoplay 
         playsinline
       ></video>
-      <div class="camera-status" v-if="!isTracking && isCameraReady">
+      <div class="camera-" v-if="!isTracking && isCameraReady">
         <span class="status-hint">⏳ 识别中...</span>
       </div>
       <div class="camera-status tracking" v-if="isTracking">
@@ -1274,7 +1274,7 @@ onBeforeUnmount(() => {
    ============================================================ */
 .status-bar {
   position: fixed;
-  bottom: 80px;
+  bottom: 50px;
   left: 50%;
   transform: translateX(-50%);
   display: flex;
